@@ -1,0 +1,38 @@
+[00:00:00.808] Server  LOG      ✓ Ready in 525ms
+[00:00:02.639] Server  ERROR   Invalid DOM property `fill-rule`. Did you mean `fillRule`?
+[00:00:03.155] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? fill-rule fillRule
+[00:00:03.155] Browser LOG     [Telegram Polling] Stopping polling
+[00:00:03.155] Browser LOG     [Socket Debug] Starting socket initialization 
+[00:00:03.155] Browser LOG     [Socket Debug] Initializing socket connection #1 
+[00:00:03.155] Browser LOG     [Socket Debug] Adding socket event listeners 
+[00:00:03.155] Browser LOG     [Socket Debug] Connecting socket 
+[00:00:03.155] Browser LOG     [Telegram Polling] Starting polling for user: 01ae2efc
+[00:00:03.155] Browser LOG     [Socket Debug] Handling user registration 01ae2efc
+[00:00:03.432] Browser LOG     [Socket Debug] Socket connected GMFVfbdF84hdXzfeAAAi
+[00:00:03.432] Browser LOG     [Socket Debug] Adding user to socket 01ae2efc
+[00:00:03.601] Browser LOG     [Socket Debug] Data changed, updating user 01ae2efc
+[00:00:03.601] Browser LOG     [Socket Debug] Updating user data 01ae2efc
+[00:00:06.834] Browser LOG     [Socket Debug] Data changed, updating user 01ae2efc
+[00:00:06.834] Browser LOG     [Socket Debug] Updating user data 01ae2efc
+[00:00:18.874] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? transform-origin transformOrigin
+[00:00:18.874] Browser LOG     [Socket Debug] Data changed, updating user 01ae2efc
+[00:00:18.874] Browser LOG     [Socket Debug] Updating user data 01ae2efc
+[00:04:23.104] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? fill-rule fillRule
+[00:04:23.104] Browser LOG     [Telegram Polling] Stopping polling
+[00:04:23.104] Browser LOG     [Socket Debug] Starting socket initialization 
+[00:04:23.104] Browser LOG     [Socket Debug] Initializing socket connection #1 
+[00:04:23.104] Browser LOG     [Socket Debug] Adding socket event listeners 
+[00:04:23.104] Browser LOG     [Socket Debug] Connecting socket 
+[00:04:23.104] Browser LOG     [Telegram Polling] Starting polling for user: e6c9955b
+[00:04:23.104] Browser LOG     [Socket Debug] Handling user registration e6c9955b
+[00:04:23.494] Browser LOG     [Socket Debug] Socket connected ByL6mY6j2tGWS5yuAAAq
+[00:04:23.494] Browser LOG     [Socket Debug] Adding user to socket e6c9955b
+[00:04:23.494] Browser LOG     [Socket Debug] Data changed, updating user e6c9955b
+[00:04:23.494] Browser LOG     [Socket Debug] Updating user data e6c9955b
+[00:04:24.683] Browser LOG     [Socket Debug] Data changed, updating user e6c9955b
+[00:04:24.683] Browser LOG     [Socket Debug] Updating user data e6c9955b
+[00:04:35.713] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? transform-origin transformOrigin
+[00:04:35.713] Browser LOG     [Socket Debug] Data changed, updating user e6c9955b
+[00:04:35.713] Browser LOG     [Socket Debug] Updating user data e6c9955b
+[00:04:41.607] Browser LOG     [Socket Debug] Data changed, updating user e6c9955b
+[00:04:41.607] Browser LOG     [Socket Debug] Updating user data e6c9955b
